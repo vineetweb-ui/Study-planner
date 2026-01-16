@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+    body {
+        @apply bg-slate-950 text-slate-50 antialiased;
+        background-image:
+            radial-gradient(circle at 15% 50%, rgba(79, 70, 229, 0.15), transparent 25%),
+            radial-gradient(circle at 85% 30%, rgba(236, 72, 153, 0.15), transparent 25%);
+        background-attachment: fixed;
+    }
+}
